@@ -1,5 +1,17 @@
 # @tanstack/virtual-core
 
+## 3.22.0
+
+### Minor Changes
+
+- [#1461](https://github.com/TanStack/virtual/pull/1461) [`09f861e`](https://github.com/TanStack/virtual/commit/09f861e0aaf2e1acc04ab8934d8c4b1d9cacc0e5) - Add a `keepMeasured` option to `measure()`. `measure({ keepMeasured: true })` keeps the measured item sizes and lays out the other items again with the current `estimateSize`.
+
+### Patch Changes
+
+- [#1463](https://github.com/TanStack/virtual/pull/1463) [`4e956c2`](https://github.com/TanStack/virtual/commit/4e956c2f4e363fe592e1c7636b242c7cbbb0a084) - With `laneAssignmentMode: 'measured'`, cache each item's lane by its key, like its size, so items keep their lanes and the lanes stay level after items are prepended, removed or reordered.
+
+- [#1464](https://github.com/TanStack/virtual/pull/1464) [`0c1cfc9`](https://github.com/TanStack/virtual/commit/0c1cfc988316d9932f530067ec804a1b90f5220b) - Fix `scrollOffset` staying above 0 on an end-anchored list that fits its viewport when its rows were measured before the scroll element was attached (rows drawn with `initialRect`) or when `followOnAppend` filled it. Commands to the end, to the first row or to offset 0 now settle at once instead of waiting 5 seconds and reporting `onSettled(false)`.
+
 ## 3.21.1
 
 ### Patch Changes

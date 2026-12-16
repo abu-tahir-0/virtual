@@ -1,5 +1,12 @@
 # @tanstack/lit-virtual
 
+## 3.16.2
+
+### Patch Changes
+
+- Updated dependencies [[`09f861e`](https://github.com/TanStack/virtual/commit/09f861e0aaf2e1acc04ab8934d8c4b1d9cacc0e5), [`4e956c2`](https://github.com/TanStack/virtual/commit/4e956c2f4e363fe592e1c7636b242c7cbbb0a084), [`0c1cfc9`](https://github.com/TanStack/virtual/commit/0c1cfc988316d9932f530067ec804a1b90f5220b)]:
+  - @tanstack/virtual-core@3.22.0
+
 ## 3.16.1
 
 ### Patch Changes
